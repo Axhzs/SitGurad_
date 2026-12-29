@@ -1,0 +1,17 @@
+{
+  "camera_index": 0,
+  "sound_enabled": true,
+  "pose_model_complexity": 1,
+  "serial_port": "",
+  "thresholds": {
+    "close_factor": 1.2,
+    "slouch_factor": 0.85,
+    "tilt_offset": 0.12,
+    "bad_seconds": 2.0,
+    "alert_cooldown": 30.0,
+    "break_minutes": 45.0,
+    "away_minutes": 3.0,
+    "calibration_seconds": 3.0
+  },
+  "baseline": null
+}

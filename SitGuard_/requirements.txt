@@ -1,0 +1,8 @@
+# SitGuard runtime requirements (tested on Python 3.12)
+# MediaPipe 0.10.21 requires numpy<2 and does not support Python 3.14.
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+pillow==12.3.0
+# Optional SitGuard 51 hardware link (set serial_port in config.json)
+pyserial==3.5
